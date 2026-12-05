@@ -5,6 +5,7 @@ import java.math.RoundingMode;
 import java.util.ArrayList;
 import java.util.Collection;
 import java.util.Collections;
+import java.util.Comparator;
 import java.util.List;
 
 import lab3.Produs;
@@ -89,6 +90,29 @@ public class Catalog {
             }
         }
         return total.setScale(2, RoundingMode.HALF_UP);
+    }
+
+    /** O copie a listei, in ordinea naturala (alfabetica, prin compareTo). */
+    public List<Produs> ordonat() {
+        List<Produs> copie = new ArrayList<>(produse);
+        Collections.sort(copie);
+        return copie;
+    }
+
+    /** O copie a listei, ordonata dupa criteriul dat. */
+    public List<Produs> ordonat(Comparator<Produs> criteriu) {
+        List<Produs> copie = new ArrayList<>(produse);
+        copie.sort(criteriu);
+        return copie;
+    }
+
+    /** Primele k produse dupa criteriul dat (lista catalogului nu se modifica). */
+    public List<Produs> top(int k, Comparator<Produs> criteriu) {
+        if (k <= 0) {
+            throw new IllegalArgumentException("k trebuie sa fie pozitiv: " + k);
+        }
+        List<Produs> ordonate = ordonat(criteriu);
+        return new ArrayList<>(ordonate.subList(0, Math.min(k, ordonate.size())));
     }
 
     /** Produsele dintr-o categorie (fara diferenta litere mari/mici). */

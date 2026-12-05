@@ -37,6 +37,7 @@ public class Comanda {
             return false;
         }
         p.scadeStoc(cantitate);
+        p.inregistreazaVanzare(cantitate);
         LinieComanda existenta = gasesteLinie(p);
         if (existenta != null) {
             existenta.mareste(cantitate); // acelasi produs (equals) => aceeasi linie

@@ -9,7 +9,7 @@ import java.util.Objects;
  * Un "produs" generic nu se vinde la stand, deci clasa nu poate fi instantiata:
  * fiecare subclasa concreta este obligata sa-si defineasca pretul final si categoria.
  */
-public abstract class Produs {
+public abstract class Produs implements Comparable<Produs> {
 
     /** Contor comun tuturor produselor: primul produs creat primeste id = 1. */
     private static int contor = 0;
@@ -18,6 +18,8 @@ public abstract class Produs {
     private final String denumire;
     private double pret;
     private int stoc;
+    /** Unitati vandute ca produs de sine statator (o linie de bon), pentru topul vanzarilor. */
+    private int vandute;
 
     /** Constructorul principal: aici (si numai aici) se face validarea. Protected: il apeleaza doar subclasele. */
     protected Produs(String denumire, double pret, int stoc) {
@@ -94,6 +96,15 @@ public abstract class Produs {
         stoc -= cantitate;
     }
 
+    public int getVandute() {
+        return vandute;
+    }
+
+    /** Vizibilitate de pachet: vanzarea se inregistreaza numai prin Comanda.adauga(...). */
+    void inregistreazaVanzare(int cantitate) {
+        vandute += cantitate;
+    }
+
     /** Pretul final depinde de categorie: fiecare subclasa concreta il calculeaza. */
     public abstract double pretFinal();
 
@@ -104,6 +115,15 @@ public abstract class Produs {
     public String toString() {
         return String.format("#%d %s (%s) | baza %.2f lei | final %.2f lei | stoc %d",
                 id, denumire, categorie(), pret, pretFinal(), getStoc());
+    }
+
+    /**
+     * Ordinea naturala: alfabetica, dupa denumire, fara diferenta litere mari/mici
+     * (aceeasi regula ca in equals, deci ordonarea este consecventa cu egalitatea).
+     */
+    @Override
+    public int compareTo(Produs altul) {
+        return denumire.compareToIgnoreCase(altul.denumire);
     }
 
     /** Egalitate dupa denumire (fara diferenta intre litere mari/mici) si dupa clasa. */

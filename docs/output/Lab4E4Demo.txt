@@ -1,0 +1,62 @@
+=== Lab4 - Etapa 4: ordonarea produselor ===
+
+--- Bonurile zilei (vanzarile) ---
+Bon nr. 1: 3 x Limonada cu busuioc, 1 x Placinta cu mere | total 93.00 lei
+Bon nr. 2: 2 x Ceai verde Sencha, 1 x Limonada cu busuioc | total 59.00 lei
+Bon nr. 3: 2 x Combo Ceai si Placinta, 2 x Ice tea de piersici | total 155.68 lei
+Bon nr. 4: 1 x Ceai verde Sencha, 1 x Scone cu stafide, 1 x Ice tea de piersici | total 66.90 lei
+Unitati vandute, numarate din bonuri: {Ceai verde Sencha=3, Combo Ceai si Placinta=2, Ice tea de piersici=3, Limonada cu busuioc=4, Placinta cu mere=1, Scone cu stafide=1}
+
+--- Ordinea 1: naturala (Comparable, alfabetic dupa denumire) ---
+Nr.  Produs                     Categoria             Baza     Final  Stoc
+1    Ceai de fructe de padure   Bauturi calde        18.00     19.50     8
+2    Ceai verde Sencha          Bauturi calde        18.00     20.00    17
+3    Combo Ceai si Placinta     Meniuri combo        56.00     49.84     7
+4    Combo Matcha si Scone      Meniuri combo        61.20     54.47     6
+5    Combo Sandvis si Ceai      Meniuri combo        46.50     41.39     3
+6    Earl Grey                  Bauturi calde        18.00     20.00    18
+7    Ice tea de piersici        Bauturi reci         20.00     28.00    12
+8    Limonada cu busuioc        Bauturi reci         16.00     19.00    11
+9    Matcha Latte               Bauturi calde        22.00     36.00     6
+10   Placinta cu mere           Patiserie            30.00     36.00     7
+11   Sandvis cu branza          Gustari sarate       24.00     26.50     3
+12   Scone cu stafide           Patiserie            28.00     25.20     7
+
+--- Ordinea 2: Comparator dupa pretul final (crescator) ---
+Nr.  Produs                     Categoria             Baza     Final  Stoc
+1    Limonada cu busuioc        Bauturi reci         16.00     19.00    11
+2    Ceai de fructe de padure   Bauturi calde        18.00     19.50     8
+3    Ceai verde Sencha          Bauturi calde        18.00     20.00    17
+4    Earl Grey                  Bauturi calde        18.00     20.00    18
+5    Scone cu stafide           Patiserie            28.00     25.20     7
+6    Sandvis cu branza          Gustari sarate       24.00     26.50     3
+7    Ice tea de piersici        Bauturi reci         20.00     28.00    12
+8    Matcha Latte               Bauturi calde        22.00     36.00     6
+9    Placinta cu mere           Patiserie            30.00     36.00     7
+10   Combo Sandvis si Ceai      Meniuri combo        46.50     41.39     3
+11   Combo Ceai si Placinta     Meniuri combo        56.00     49.84     7
+12   Combo Matcha si Scone      Meniuri combo        61.20     54.47     6
+
+--- Ordinea 3: Comparator dupa unitati vandute (descrescator) ---
+  Limonada cu busuioc         4 buc.
+  Ceai verde Sencha           3 buc.
+  Ice tea de piersici         3 buc.
+  Combo Ceai si Placinta      2 buc.
+  Placinta cu mere            1 buc.
+  Scone cu stafide            1 buc.
+  Ceai de fructe de padure    0 buc.
+  Combo Matcha si Scone       0 buc.
+  Combo Sandvis si Ceai       0 buc.
+  Earl Grey                   0 buc.
+  Matcha Latte                0 buc.
+  Sandvis cu branza           0 buc.
+
+--- top(4, DUPA_VANZARI), k = 3 + N % 3 ---
+  1. Limonada cu busuioc         4 buc. (din bonuri: 4)
+  2. Ceai verde Sencha           3 buc. (din bonuri: 3)
+  3. Ice tea de piersici         3 buc. (din bonuri: 3)
+  4. Combo Ceai si Placinta      2 buc. (din bonuri: 2)
+
+--- top(2, ...) cu un Comparator scris ca lambda: cele mai scumpe ---
+  Combo Matcha si Scone        54.47 lei
+  Combo Ceai si Placinta       49.84 lei
