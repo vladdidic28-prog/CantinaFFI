@@ -1,0 +1,4 @@
+VerificareProdusAbstract.java:6: error: Produs is abstract; cannot be instantiated
+        Produs p = new Produs("Ceai", 10.0, 5);
+                   ^
+1 error

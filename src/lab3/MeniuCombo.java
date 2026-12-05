@@ -14,6 +14,8 @@ import java.util.List;
  */
 public class MeniuCombo extends Produs {
 
+    public static final String CATEGORIE = "Meniuri combo";
+
     private final List<Produs> componente = new ArrayList<>();
 
     public MeniuCombo(String denumire) {
@@ -44,6 +46,11 @@ public class MeniuCombo extends Produs {
             suma += p.pretFinal();
         }
         return rotunjeste(suma);
+    }
+
+    @Override
+    public String categorie() {
+        return CATEGORIE;
     }
 
     @Override
@@ -100,8 +107,8 @@ public class MeniuCombo extends Produs {
             }
             sb.append(p.getDenumire());
         }
-        return String.format("#%d %s | suma componente %.2f lei | -%d%% | final %.2f lei | stoc %d [combo: %s]",
-                getId(), getDenumire(), sumaComponente(), Parametri.REDUCERE_COMBO,
+        return String.format("#%d %s (%s) | suma componente %.2f lei | -%d%% | final %.2f lei | stoc %d [combo: %s]",
+                getId(), getDenumire(), categorie(), sumaComponente(), Parametri.REDUCERE_COMBO,
                 pretFinal(), getStoc(), sb);
     }
 }

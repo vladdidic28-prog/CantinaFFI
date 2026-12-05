@@ -6,6 +6,8 @@ package lab3;
  */
 public class Patiserie extends Produs {
 
+    public static final String CATEGORIE = "Patiserie";
+
     private final int gramaj;
     private final boolean vegana;
 
@@ -27,8 +29,13 @@ public class Patiserie extends Produs {
     }
 
     @Override
+    public String categorie() {
+        return CATEGORIE;
+    }
+
+    @Override
     public double pretFinal() {
-        return rotunjeste(super.pretFinal() * gramaj / 100.0);
+        return rotunjeste(getPret() * gramaj / 100.0);
     }
 
     @Override

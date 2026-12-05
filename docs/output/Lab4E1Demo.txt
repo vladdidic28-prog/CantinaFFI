@@ -1,0 +1,31 @@
+=== Lab4 - Etapa 1: produsul abstract ===
+Produs este abstracta?  true
+Bautura este abstracta? true
+
+--- Toate produsele standului, cu categoria lor ---
+#1 Ceai verde Sencha (Bauturi calde) | baza 18.00 lei | final 20.00 lei | stoc 20 [350 ml] [cald, ceai verde]
+#2 Earl Grey (Bauturi calde) | baza 18.00 lei | final 20.00 lei | stoc 20 [350 ml] [cald, ceai negru]
+#3 Matcha Latte (Bauturi calde) | baza 22.00 lei | final 36.00 lei | stoc 6 [350 ml] [cald, matcha]
+#4 Ceai de fructe de padure (Bauturi calde) | baza 18.00 lei | final 19.50 lei | stoc 8 [250 ml] [cald, ceai de fructe]
+#5 Ice tea de piersici (Bauturi reci) | baza 20.00 lei | final 28.00 lei | stoc 15 [500 ml] [rece, cu sirop]
+#6 Limonada cu busuioc (Bauturi reci) | baza 16.00 lei | final 19.00 lei | stoc 15 [400 ml] [rece]
+#7 Placinta cu mere (Patiserie) | baza 30.00 lei | final 36.00 lei | stoc 10 [120 g]
+#8 Scone cu stafide (Patiserie) | baza 28.00 lei | final 25.20 lei | stoc 8 [90 g]
+#9 Sandvis cu branza (Gustari sarate) | baza 24.00 lei | final 26.50 lei | stoc 3 [incalzita]
+#10 Combo Ceai si Placinta (Meniuri combo) | suma componente 56.00 lei | -11% | final 49.84 lei | stoc 10 [combo: Earl Grey + Placinta cu mere]
+#11 Combo Matcha si Scone (Meniuri combo) | suma componente 61.20 lei | -11% | final 54.47 lei | stoc 6 [combo: Matcha Latte + Scone cu stafide]
+#12 Combo Sandvis si Ceai (Meniuri combo) | suma componente 46.50 lei | -11% | final 41.39 lei | stoc 3 [combo: Sandvis cu branza + Ceai verde Sencha]
+
+--- categorie() si pretFinal() apelate prin referinta de tip Produs ---
+Ceai verde Sencha          Bauturi calde      20.00 lei
+Earl Grey                  Bauturi calde      20.00 lei
+Matcha Latte               Bauturi calde      36.00 lei
+Ceai de fructe de padure   Bauturi calde      19.50 lei
+Ice tea de piersici        Bauturi reci       28.00 lei
+Limonada cu busuioc        Bauturi reci       19.00 lei
+Placinta cu mere           Patiserie          36.00 lei
+Scone cu stafide           Patiserie          25.20 lei
+Sandvis cu branza          Gustari sarate     26.50 lei
+Combo Ceai si Placinta     Meniuri combo      49.84 lei
+Combo Matcha si Scone      Meniuri combo      54.47 lei
+Combo Sandvis si Ceai      Meniuri combo      41.39 lei

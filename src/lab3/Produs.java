@@ -4,10 +4,12 @@ import java.util.Locale;
 import java.util.Objects;
 
 /**
- * Superclasa ierarhiei de produse ale standului.
+ * Superclasa ABSTRACTA a ierarhiei de produse ale standului (Lucrarea nr. 4, Etapa 1).
  * Un produs are un id unic (din contor static), o denumire, un pret de baza si un stoc.
+ * Un "produs" generic nu se vinde la stand, deci clasa nu poate fi instantiata:
+ * fiecare subclasa concreta este obligata sa-si defineasca pretul final si categoria.
  */
-public class Produs {
+public abstract class Produs {
 
     /** Contor comun tuturor produselor: primul produs creat primeste id = 1. */
     private static int contor = 0;
@@ -17,8 +19,8 @@ public class Produs {
     private double pret;
     private int stoc;
 
-    /** Constructorul principal: aici (si numai aici) se face validarea. */
-    public Produs(String denumire, double pret, int stoc) {
+    /** Constructorul principal: aici (si numai aici) se face validarea. Protected: il apeleaza doar subclasele. */
+    protected Produs(String denumire, double pret, int stoc) {
         valideaza(denumire, pret, stoc);
         this.id = ++contor; // se atribuie dupa validare: un produs invalid nu "consuma" un id
         this.denumire = denumire.trim();
@@ -27,7 +29,7 @@ public class Produs {
     }
 
     /** Produs fara stoc initial; reutilizeaza constructorul principal prin this(...). */
-    public Produs(String denumire, double pret) {
+    protected Produs(String denumire, double pret) {
         this(denumire, pret, 0);
     }
 
@@ -83,15 +85,16 @@ public class Produs {
         stoc -= cantitate;
     }
 
-    /** In Produs intoarce pretul de baza; subclasele o suprascriu. */
-    public double pretFinal() {
-        return pret;
-    }
+    /** Pretul final depinde de categorie: fiecare subclasa concreta il calculeaza. */
+    public abstract double pretFinal();
+
+    /** Denumirea categoriei produsului (ex. "Bauturi calde"). */
+    public abstract String categorie();
 
     @Override
     public String toString() {
-        return String.format("#%d %s | baza %.2f lei | final %.2f lei | stoc %d",
-                id, denumire, pret, pretFinal(), getStoc());
+        return String.format("#%d %s (%s) | baza %.2f lei | final %.2f lei | stoc %d",
+                id, denumire, categorie(), pret, pretFinal(), getStoc());
     }
 
     /** Egalitate dupa denumire (fara diferenta intre litere mari/mici) si dupa clasa. */

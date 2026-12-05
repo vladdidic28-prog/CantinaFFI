@@ -3,6 +3,8 @@ package lab3;
 /** Categoria "Gustari sarate": pretul creste daca gustarea se serveste incalzita. */
 public class Gustare extends Produs {
 
+    public static final String CATEGORIE = "Gustari sarate";
+
     private static final double SUPLIMENT_INCALZIRE = 2.5;
 
     private final boolean incalzita;
@@ -17,9 +19,14 @@ public class Gustare extends Produs {
     }
 
     @Override
+    public String categorie() {
+        return CATEGORIE;
+    }
+
+    @Override
     public double pretFinal() {
         double supliment = incalzita ? SUPLIMENT_INCALZIRE : 0.0;
-        return rotunjeste(super.pretFinal() + supliment);
+        return rotunjeste(getPret() + supliment);
     }
 
     @Override

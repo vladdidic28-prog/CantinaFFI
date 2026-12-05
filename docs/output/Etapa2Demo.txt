@@ -1,13 +1,13 @@
 === Etapa 2: superclasa Produs ===
-#1 Espresso | baza 15.00 lei | final 15.00 lei | stoc 30
-#2 Apa plata | baza 8.00 lei | final 8.00 lei | stoc 0
-#3 Biscuit de ovaz | baza 12.50 lei | final 12.50 lei | stoc 20
+#1 Biscuiti sarati (Gustari sarate) | baza 15.00 lei | final 15.00 lei | stoc 30 [la temperatura camerei]
+#2 Apa plata (Bauturi reci) | baza 8.00 lei | final 8.00 lei | stoc 0 [250 ml] [rece]
+#3 Biscuit de ovaz (Patiserie) | baza 12.50 lei | final 12.50 lei | stoc 20 [100 g]
 Id-ul celui de-al treilea produs creat: 3
 
 --- Validare: date invalide => IllegalArgumentException ---
-new Produs("", 10, 5) -> IllegalArgumentException: Denumirea produsului nu poate fi goala.
-new Produs("Cacao", -3, 5) -> IllegalArgumentException: Pretul nu poate fi negativ: -3.0
-new Produs("Cacao", 3, -1) -> IllegalArgumentException: Stocul nu poate fi negativ: -1
+new Gustare("", 10, 5, false) -> IllegalArgumentException: Denumirea produsului nu poate fi goala.
+new Gustare("Covrig", -3, 5, false) -> IllegalArgumentException: Pretul nu poate fi negativ: -3.0
+new Gustare("Covrig", 3, -1, false) -> IllegalArgumentException: Stocul nu poate fi negativ: -1
 Produsul valid creat dupa 3 esecuri are id = 4 (produsele invalide nu consuma id-uri)
 
 --- equals: dupa denumire, fara diferenta litere mari/mici ---
@@ -15,5 +15,5 @@ a.equals(espresso2) = true (id-uri diferite: 1 si 5)
 a.equals(b)         = false
 hashCode egal       = true
 
---- pretFinal() in Produs intoarce pretul de baza ---
-Espresso: baza 15.00, final 15.00
+--- pretFinal() este abstracta in Produs; Gustare neincalzita: final = baza ---
+Biscuiti sarati: baza 15.00, final 15.00

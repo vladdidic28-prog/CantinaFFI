@@ -3,6 +3,8 @@ package lab3;
 /** Al doilea nivel al ramurii: Produs -> Bautura -> BauturaRece. */
 public class BauturaRece extends Bautura {
 
+    public static final String CATEGORIE = "Bauturi reci";
+
     private static final double SUPLIMENT_SIROP = 3.0;
 
     private final boolean cuSirop;
@@ -14,6 +16,11 @@ public class BauturaRece extends Bautura {
 
     public boolean isCuSirop() {
         return cuSirop;
+    }
+
+    @Override
+    public String categorie() {
+        return CATEGORIE;
     }
 
     @Override
