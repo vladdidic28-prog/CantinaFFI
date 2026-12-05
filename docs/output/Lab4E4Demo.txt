@@ -4,7 +4,7 @@
 Bon nr. 1: 3 x Limonada cu busuioc, 1 x Placinta cu mere | total 93.00 lei
 Bon nr. 2: 2 x Ceai verde Sencha, 1 x Limonada cu busuioc | total 59.00 lei
 Bon nr. 3: 2 x Combo Ceai si Placinta, 2 x Ice tea de piersici | total 155.68 lei
-Bon nr. 4: 1 x Ceai verde Sencha, 1 x Scone cu stafide, 1 x Ice tea de piersici | total 66.90 lei
+Bon nr. 4: 1 x Ceai verde Sencha, 1 x Scone cu stafide, 1 x Ice tea de piersici | total 73.20 lei
 Unitati vandute, numarate din bonuri: {Ceai verde Sencha=3, Combo Ceai si Placinta=2, Ice tea de piersici=3, Limonada cu busuioc=4, Placinta cu mere=1, Scone cu stafide=1}
 
 --- Ordinea 1: naturala (Comparable, alfabetic dupa denumire) ---

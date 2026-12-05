@@ -2,7 +2,12 @@ package lab3;
 
 import java.util.Locale;
 
-/** Etapa 5: bonul, cadoul la fiecare al k-lea bon si regula proprie "Perechea de ceai". */
+import lab4.RegulaPerecheCeai;
+
+/**
+ * Etapa 5: bonul, cadoul la fiecare al k-lea bon si regula proprie "Perechea de ceai".
+ * Lucrarea nr. 4: regula este clasa lab4.RegulaPerecheCeai si se transmite bonului ca parametru.
+ */
 public class Etapa5Demo {
 
     public static void main(String[] args) {
@@ -17,13 +22,13 @@ public class Etapa5Demo {
         Comanda c1 = new Comanda();
         c1.adauga(stand.get("sencha"), 2);
         c1.adauga(stand.get("scone"), 1);
-        new Bon(c1).afiseaza();
+        new Bon(c1, new RegulaPerecheCeai()).afiseaza();
 
         System.out.println("\n--- Scenariul 2: regula NU se activeaza (bautura rece + patiserie) ---");
         Comanda c2 = new Comanda();
         c2.adauga(stand.get("limonada"), 2);
         c2.adauga(stand.get("placinta"), 1);
-        new Bon(c2).afiseaza();
+        new Bon(c2, new RegulaPerecheCeai()).afiseaza();
 
         System.out.println("\n--- Bonurile 3 si 4 (emise fara afisare completa) ---");
         for (int i = 3; i <= 4; i++) {

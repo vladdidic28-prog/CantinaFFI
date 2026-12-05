@@ -10,14 +10,10 @@ import java.util.List;
  * Comanda CONTINE liniile ei (compozitie): liniile se creeaza aici, in adauga(...),
  * si dispar odata cu comanda. Produsele din linii, in schimb, exista independent de comanda.
  *
- * Regula proprie a standului ("Perechea de ceai"): daca in comanda exista cel putin o bautura
- * calda si cel putin o patiserie, o singura bucata din cea mai ieftina patiserie are -25%.
- * Regula sta in Comanda deoarece depinde de continutul comenzii in ansamblu.
+ * Lucrarea nr. 4: regula proprie "Perechea de ceai" a fost mutata din Comanda in clasa
+ * lab4.RegulaPerecheCeai; reducerile se aleg acum de bon (interfata RegulaReducere).
  */
 public class Comanda {
-
-    /** Procentul reducerii din regula proprie. */
-    public static final int REDUCERE_PERECHE_PROCENT = 25;
 
     private final List<LinieComanda> linii = new ArrayList<>();
 
@@ -73,35 +69,8 @@ public class Comanda {
         return suma.setScale(2, RoundingMode.HALF_UP);
     }
 
-    /** Patiseria cea mai ieftina din comanda, daca regula "Perechea de ceai" este activa; altfel null. */
-    public Produs patiserieCuReducere() {
-        boolean areBauturaCalda = false;
-        Produs ieftina = null;
-        for (LinieComanda l : linii) {
-            Produs p = l.getProdus();
-            if (p instanceof BauturaCalda) {
-                areBauturaCalda = true;
-            } else if (p instanceof Patiserie
-                    && (ieftina == null || p.pretFinal() < ieftina.pretFinal())) {
-                ieftina = p;
-            }
-        }
-        return areBauturaCalda ? ieftina : null;
-    }
-
-    /** Valoarea reducerii date de regula proprie (0.00 daca regula nu se activeaza). */
-    public BigDecimal reducereRegula() {
-        Produs p = patiserieCuReducere();
-        if (p == null) {
-            return BigDecimal.ZERO.setScale(2);
-        }
-        return BigDecimal.valueOf(p.pretFinal())
-                .multiply(BigDecimal.valueOf(REDUCERE_PERECHE_PROCENT))
-                .divide(BigDecimal.valueOf(100), 2, RoundingMode.HALF_UP);
-    }
-
-    /** Totalul de plata, rotunjit la doua zecimale. */
+    /** Totalul comenzii, fara reduceri (reducerea o aplica bonul). */
     public BigDecimal total() {
-        return subtotalLinii().subtract(reducereRegula()).setScale(2, RoundingMode.HALF_UP);
+        return subtotalLinii();
     }
 }

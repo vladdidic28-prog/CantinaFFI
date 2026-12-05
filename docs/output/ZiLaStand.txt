@@ -9,7 +9,7 @@ Ceai verde Sencha                  2 x   20.00 =     40.00 lei
 Scone cu stafide                   1 x   25.20 =     25.20 lei
 --------------------------------------------------------------
 Subtotal                                             65.20 lei
-Reducere 'Perechea de ceai' (Scone cu stafide)       -6.30 lei
+Reducere 'Perechea de ceai'                          -6.30 lei
 TOTAL                                                58.90 lei
 --------------------------------------------------------------
 
@@ -65,7 +65,7 @@ Matcha Latte                       1 x   36.00 =     36.00 lei
 Placinta cu mere                   1 x   36.00 =     36.00 lei
 --------------------------------------------------------------
 Subtotal                                             72.00 lei
-Reducere 'Perechea de ceai' (Placinta cu mere)       -9.00 lei
+Reducere 'Perechea de ceai'                          -9.00 lei
 TOTAL                                                63.00 lei
 CADOU (bonul nr. 6): un plic de ceai Sencha de incercare
 --------------------------------------------------------------

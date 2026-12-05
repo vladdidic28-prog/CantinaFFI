@@ -1,0 +1,106 @@
+=== Lab4 - Etapa 5: regulile de reducere ===
+Procent fix = 5 + N % 5 = 7%; prag = 100 + 10 * (N % 4) = 130 lei (reducere 15 lei)
+
+--- Aceeasi comanda, emisa cu cate o singura regula ---
+
+Regula: Procent fix 7%
+--------------------------------------------------------------
+Ceainaria Frunza - BON NR. 1
+--------------------------------------------------------------
+Ceai verde Sencha                  2 x   20.00 =     40.00 lei
+Placinta cu mere                   1 x   36.00 =     36.00 lei
+Limonada cu busuioc                2 x   19.00 =     38.00 lei
+Scone cu stafide                   1 x   25.20 =     25.20 lei
+--------------------------------------------------------------
+Subtotal                                            139.20 lei
+Reducere 'Procent fix 7%'                            -9.74 lei
+TOTAL                                               129.46 lei
+--------------------------------------------------------------
+
+Regula: Peste 130 lei: -15 lei
+--------------------------------------------------------------
+Ceainaria Frunza - BON NR. 2
+--------------------------------------------------------------
+Ceai verde Sencha                  2 x   20.00 =     40.00 lei
+Placinta cu mere                   1 x   36.00 =     36.00 lei
+Limonada cu busuioc                2 x   19.00 =     38.00 lei
+Scone cu stafide                   1 x   25.20 =     25.20 lei
+--------------------------------------------------------------
+Subtotal                                            139.20 lei
+Reducere 'Peste 130 lei: -15 lei'                   -15.00 lei
+TOTAL                                               124.20 lei
+--------------------------------------------------------------
+
+Regula: Perechea de ceai
+--------------------------------------------------------------
+Ceainaria Frunza - BON NR. 3
+--------------------------------------------------------------
+Ceai verde Sencha                  2 x   20.00 =     40.00 lei
+Placinta cu mere                   1 x   36.00 =     36.00 lei
+Limonada cu busuioc                2 x   19.00 =     38.00 lei
+Scone cu stafide                   1 x   25.20 =     25.20 lei
+--------------------------------------------------------------
+Subtotal                                            139.20 lei
+Reducere 'Perechea de ceai'                          -6.30 lei
+TOTAL                                               132.90 lei
+--------------------------------------------------------------
+
+Regula: Happy hour -20% bauturi reci
+--------------------------------------------------------------
+Ceainaria Frunza - BON NR. 4
+--------------------------------------------------------------
+Ceai verde Sencha                  2 x   20.00 =     40.00 lei
+Placinta cu mere                   1 x   36.00 =     36.00 lei
+Limonada cu busuioc                2 x   19.00 =     38.00 lei
+Scone cu stafide                   1 x   25.20 =     25.20 lei
+--------------------------------------------------------------
+Subtotal                                            139.20 lei
+Reducere 'Happy hour -20% bauturi reci'              -7.60 lei
+TOTAL                                               131.60 lei
+--------------------------------------------------------------
+
+--- Aceeasi comanda, cu toate regulile: bonul alege cea mai avantajoasa ---
+--------------------------------------------------------------
+Ceainaria Frunza - BON NR. 5
+--------------------------------------------------------------
+Ceai verde Sencha                  2 x   20.00 =     40.00 lei
+Placinta cu mere                   1 x   36.00 =     36.00 lei
+Limonada cu busuioc                2 x   19.00 =     38.00 lei
+Scone cu stafide                   1 x   25.20 =     25.20 lei
+--------------------------------------------------------------
+Subtotal                                            139.20 lei
+Reducere 'Peste 130 lei: -15 lei'                   -15.00 lei
+TOTAL                                               124.20 lei
+--------------------------------------------------------------
+
+--- Comanda mica: 1 x Matcha Latte + 1 x Placinta cu mere, toate regulile ---
+  Procent fix 7%                 reducere   5.04 lei
+  Peste 130 lei: -15 lei         reducere   0.00 lei
+  Perechea de ceai               reducere   9.00 lei
+  Happy hour -20% bauturi reci   reducere   0.00 lei
+--------------------------------------------------------------
+Ceainaria Frunza - BON NR. 6
+--------------------------------------------------------------
+Matcha Latte                       1 x   36.00 =     36.00 lei
+Placinta cu mere                   1 x   36.00 =     36.00 lei
+--------------------------------------------------------------
+Subtotal                                             72.00 lei
+Reducere 'Perechea de ceai'                          -9.00 lei
+TOTAL                                                63.00 lei
+CADOU (bonul nr. 6): un plic de ceai Sencha de incercare
+--------------------------------------------------------------
+
+--- Regula noua, scrisa pe loc ca lambda: clasa Bon nu se modifica ---
+Reducere '3+ bauturi: -5 lei' pentru prima comanda: 5.00 lei
+--------------------------------------------------------------
+Ceainaria Frunza - BON NR. 7
+--------------------------------------------------------------
+Ceai verde Sencha                  2 x   20.00 =     40.00 lei
+Placinta cu mere                   1 x   36.00 =     36.00 lei
+Limonada cu busuioc                2 x   19.00 =     38.00 lei
+Scone cu stafide                   1 x   25.20 =     25.20 lei
+--------------------------------------------------------------
+Subtotal                                            139.20 lei
+Reducere '3+ bauturi: -5 lei'                        -5.00 lei
+TOTAL                                               134.20 lei
+--------------------------------------------------------------

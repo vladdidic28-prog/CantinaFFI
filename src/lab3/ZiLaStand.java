@@ -7,6 +7,8 @@ import java.util.List;
 import java.util.Locale;
 import java.util.Map;
 
+import lab4.RegulaPerecheCeai;
+
 /**
  * Etapa 7: o zi la stand (scenariu fix in cod).
  * Rezultatul zilei se reconstituie din bonurile afisate in aceeasi executie.
@@ -82,7 +84,7 @@ public class ZiLaStand {
             System.out.println("  Comanda goala: nu se emite bon.");
             return;
         }
-        Bon bon = new Bon(comanda);
+        Bon bon = new Bon(comanda, new RegulaPerecheCeai());
         bonuri.add(bon);
         bon.afiseaza();
     }
