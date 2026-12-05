@@ -1,11 +1,15 @@
 package lab3;
 
+import lab4.Perisabil;
+
 /** Al doilea nivel al ramurii: Produs -> Bautura -> BauturaRece. */
-public class BauturaRece extends Bautura {
+public class BauturaRece extends Bautura implements Perisabil {
 
     public static final String CATEGORIE = "Bauturi reci";
 
     private static final double SUPLIMENT_SIROP = 3.0;
+    /** Bauturile reci se prepara la stand (fresh), fara conservanti. */
+    private static final int TERMEN_ORE = 24;
 
     private final boolean cuSirop;
 
@@ -16,6 +20,11 @@ public class BauturaRece extends Bautura {
 
     public boolean isCuSirop() {
         return cuSirop;
+    }
+
+    @Override
+    public int termenOre() {
+        return TERMEN_ORE;
     }
 
     @Override

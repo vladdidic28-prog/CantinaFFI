@@ -1,0 +1,18 @@
+=== Lab4 - Etapa 2: capacitatile produselor ===
+Ceai verde Sencha          (Bauturi calde) | la comanda: gata in aproximativ 3 min
+Earl Grey                  (Bauturi calde) | la comanda: gata in aproximativ 4 min
+Matcha Latte               (Bauturi calde) | la comanda: gata in aproximativ 2 min
+Ceai de fructe de padure   (Bauturi calde) | la comanda: gata in aproximativ 6 min
+Ice tea de piersici        (Bauturi reci) | perisabil: valabil 24 h, se vinde azi
+Limonada cu busuioc        (Bauturi reci) | perisabil: valabil 24 h, se vinde azi
+Placinta cu mere           (Patiserie) | perisabil: valabil 2 zile
+Scone cu stafide           (Patiserie) | perisabil: valabil 2 zile
+Sandvis cu branza          (Gustari sarate) | perisabil: valabil 12 h, se vinde azi | la comanda: gata in aproximativ 5 min
+
+--- Cate produse are fiecare capacitate ---
+Perisabil: 5, PreparatLaComanda: 5, ambele interfete: 1
+
+--- Metoda default din interfata, apelata prin tipul interfetei ---
+De vandut azi: Ice tea de piersici (24 h)
+De vandut azi: Limonada cu busuioc (24 h)
+De vandut azi: Sandvis cu branza (12 h)

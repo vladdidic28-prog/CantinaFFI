@@ -1,11 +1,20 @@
 package lab3;
 
-/** Categoria "Gustari sarate": pretul creste daca gustarea se serveste incalzita. */
-public class Gustare extends Produs {
+import lab4.Perisabil;
+import lab4.PreparatLaComanda;
+
+/**
+ * Categoria "Gustari sarate": pretul creste daca gustarea se serveste incalzita.
+ * Gustarea are ambele capacitati: se strica repede (Perisabil) si se pregateste la comanda.
+ */
+public class Gustare extends Produs implements Perisabil, PreparatLaComanda {
 
     public static final String CATEGORIE = "Gustari sarate";
 
     private static final double SUPLIMENT_INCALZIRE = 2.5;
+    private static final int TERMEN_ORE = 12;
+    private static final int MINUTE_INCALZIRE = 5;
+    private static final int MINUTE_SERVIRE_RECE = 1;
 
     private final boolean incalzita;
 
@@ -16,6 +25,16 @@ public class Gustare extends Produs {
 
     public boolean isIncalzita() {
         return incalzita;
+    }
+
+    @Override
+    public int termenOre() {
+        return TERMEN_ORE;
+    }
+
+    @Override
+    public int minutePreparare() {
+        return incalzita ? MINUTE_INCALZIRE : MINUTE_SERVIRE_RECE;
     }
 
     @Override

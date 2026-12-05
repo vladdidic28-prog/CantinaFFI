@@ -1,7 +1,9 @@
 package lab3;
 
-/** Al doilea nivel al ramurii: Produs -> Bautura -> BauturaCalda. */
-public class BauturaCalda extends Bautura {
+import lab4.PreparatLaComanda;
+
+/** Al doilea nivel al ramurii: Produs -> Bautura -> BauturaCalda. Se prepara la comanda. */
+public class BauturaCalda extends Bautura implements PreparatLaComanda {
 
     public static final String CATEGORIE = "Bauturi calde";
 
@@ -17,6 +19,12 @@ public class BauturaCalda extends Bautura {
 
     public Infuzie getInfuzie() {
         return infuzie;
+    }
+
+    /** Timpul de infuzare depinde de tipul de ceai (din enum). */
+    @Override
+    public int minutePreparare() {
+        return infuzie.getMinuteInfuzare();
     }
 
     @Override

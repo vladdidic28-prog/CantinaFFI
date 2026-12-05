@@ -1,12 +1,18 @@
 package lab3;
 
+import lab4.Perisabil;
+
 /**
  * Categoria "Patiserie": pretul de baza este pretul la 100 g;
  * pretul final depinde de gramajul bucatii.
  */
-public class Patiserie extends Produs {
+public class Patiserie extends Produs implements Perisabil {
 
     public static final String CATEGORIE = "Patiserie";
+
+    /** Patiseria proaspata se pastreaza 2 zile; cea vegana (fara oua si lapte) 3 zile. */
+    private static final int TERMEN_ORE = 48;
+    private static final int TERMEN_ORE_VEGANA = 72;
 
     private final int gramaj;
     private final boolean vegana;
@@ -26,6 +32,11 @@ public class Patiserie extends Produs {
 
     public boolean isVegana() {
         return vegana;
+    }
+
+    @Override
+    public int termenOre() {
+        return vegana ? TERMEN_ORE_VEGANA : TERMEN_ORE;
     }
 
     @Override
