@@ -1,0 +1,26 @@
+=== Etapa 3: produsele standului Ceainaria Frunza ===
+N = 7, minim produse = 7, produse in catalog = 9
+
+#1 Ceai verde Sencha | baza 18.00 lei | final 20.00 lei | stoc 20 [350 ml] [cald, ceai verde]
+#2 Earl Grey | baza 18.00 lei | final 20.00 lei | stoc 20 [350 ml] [cald, ceai negru]
+#3 Matcha Latte | baza 22.00 lei | final 36.00 lei | stoc 6 [350 ml] [cald, matcha]
+#4 Ceai de fructe de padure | baza 18.00 lei | final 19.50 lei | stoc 8 [250 ml] [cald, ceai de fructe]
+#5 Ice tea de piersici | baza 20.00 lei | final 28.00 lei | stoc 15 [500 ml] [rece, cu sirop]
+#6 Limonada cu busuioc | baza 16.00 lei | final 19.00 lei | stoc 15 [400 ml] [rece]
+#7 Placinta cu mere | baza 30.00 lei | final 36.00 lei | stoc 10 [120 g]
+#8 Scone cu stafide | baza 28.00 lei | final 25.20 lei | stoc 8 [90 g]
+#9 Sandvis cu branza | baza 24.00 lei | final 26.50 lei | stoc 3 [incalzita]
+
+--- De unde vine diferenta intre pretul de baza si cel final ---
+Ceai verde Sencha          BauturaCalda   baza  18.00 -> final  20.00 (diferenta +2.00)
+Earl Grey                  BauturaCalda   baza  18.00 -> final  20.00 (diferenta +2.00)
+Matcha Latte               BauturaCalda   baza  22.00 -> final  36.00 (diferenta +14.00)
+Ceai de fructe de padure   BauturaCalda   baza  18.00 -> final  19.50 (diferenta +1.50)
+Ice tea de piersici        BauturaRece    baza  20.00 -> final  28.00 (diferenta +8.00)
+Limonada cu busuioc        BauturaRece    baza  16.00 -> final  19.00 (diferenta +3.00)
+Placinta cu mere           Patiserie      baza  30.00 -> final  36.00 (diferenta +6.00)
+Scone cu stafide           Patiserie      baza  28.00 -> final  25.20 (diferenta -2.80)
+Sandvis cu branza          Gustare        baza  24.00 -> final  26.50 (diferenta +2.50)
+
+--- Ierarhia (doua niveluri sub Produs) ---
+BauturaCalda extinde Bautura extinde Produs

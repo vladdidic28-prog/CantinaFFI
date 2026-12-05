@@ -1,0 +1,50 @@
+=== Etapa 5: bonul si regula proprie ===
+k = 6 (fiecare al 6-lea bon primeste cadou)
+
+--- Scenariul 1: regula SE ACTIVEAZA (bautura calda + patiserie) ---
+--------------------------------------------------------------
+Ceainaria Frunza - BON NR. 1
+--------------------------------------------------------------
+Ceai verde Sencha                  2 x   20.00 =     40.00 lei
+Scone cu stafide                   1 x   25.20 =     25.20 lei
+--------------------------------------------------------------
+Subtotal                                             65.20 lei
+Reducere 'Perechea de ceai' (Scone cu stafide)       -6.30 lei
+TOTAL                                                58.90 lei
+--------------------------------------------------------------
+
+--- Scenariul 2: regula NU se activeaza (bautura rece + patiserie) ---
+--------------------------------------------------------------
+Ceainaria Frunza - BON NR. 2
+--------------------------------------------------------------
+Limonada cu busuioc                2 x   19.00 =     38.00 lei
+Placinta cu mere                   1 x   36.00 =     36.00 lei
+--------------------------------------------------------------
+Subtotal                                             74.00 lei
+TOTAL                                                74.00 lei
+--------------------------------------------------------------
+
+--- Bonurile 3 si 4 (emise fara afisare completa) ---
+Bon nr. 3 emis, total 28.00 lei, cadou: false
+Bon nr. 4 emis, total 28.00 lei, cadou: false
+
+--- Bonul 5 (k - 1): fara cadou ---
+--------------------------------------------------------------
+Ceainaria Frunza - BON NR. 5
+--------------------------------------------------------------
+Ceai de fructe de padure           1 x   19.50 =     19.50 lei
+--------------------------------------------------------------
+Subtotal                                             19.50 lei
+TOTAL                                                19.50 lei
+--------------------------------------------------------------
+
+--- Bonul 6 (k): CU cadou ---
+--------------------------------------------------------------
+Ceainaria Frunza - BON NR. 6
+--------------------------------------------------------------
+Ceai de fructe de padure           1 x   19.50 =     19.50 lei
+--------------------------------------------------------------
+Subtotal                                             19.50 lei
+TOTAL                                                19.50 lei
+CADOU (bonul nr. 6): un plic de ceai Sencha de incercare
+--------------------------------------------------------------

@@ -1,0 +1,51 @@
+=== Etapa 6.1: agregarea (Meniu are produse create in afara lui) ===
+
+(1) Acelasi obiect produs se afla in doua meniuri:
+== Meniul diminetii ==
+   Ceai verde Sencha          20.00 lei
+   Scone cu stafide           25.20 lei
+   Sandvis cu branza          26.50 lei
+== Meniul zilei ==
+   Earl Grey                  20.00 lei
+   Ceai verde Sencha          20.00 lei
+   Placinta cu mere           36.00 lei
+   Limonada cu busuioc        19.00 lei
+Sencha din ambele meniuri este acelasi obiect (==)? true
+
+(2) Modificarea pretului prin setter se vede in ambele meniuri:
+Pret de baza Sencha: 18.00 -> 21.00
+== Meniul diminetii ==
+   Ceai verde Sencha          23.00 lei
+   Scone cu stafide           25.20 lei
+   Sandvis cu branza          26.50 lei
+== Meniul zilei ==
+   Earl Grey                  20.00 lei
+   Ceai verde Sencha          23.00 lei
+   Placinta cu mere           36.00 lei
+   Limonada cu busuioc        19.00 lei
+
+(3) Dupa meniuDimineata = null, produsele exista in continuare:
+meniuDimineata == null? true
+Produsul Sencha exista: #1 Ceai verde Sencha | baza 21.00 lei | final 23.00 lei | stoc 20 [350 ml] [cald, ceai verde]
+Comanda cu produse din meniul disparut: total 41.90 lei
+== Meniul zilei ==
+   Earl Grey                  20.00 lei
+   Ceai verde Sencha          23.00 lei
+   Placinta cu mere           36.00 lei
+   Limonada cu busuioc        19.00 lei
+
+=== Etapa 6.2: meniul combo (este un Produs si are produse) ===
+#10 Combo Ceai si Placinta | suma componente 56.00 lei | -11% | final 49.84 lei | stoc 10 [combo: Earl Grey + Placinta cu mere]
+Componente: Earl Grey (20.0) + Placinta cu mere (36.0)
+Calcul manual: (20.00 + 36.00) * (1 - 11/100) = 56.00 * 0.89 = 49.84 lei
+Este un Produs? true
+
+--- Stocul combo-ului = minimul stocurilor componentelor ---
+Stoc Earl Grey: 20, Placinta: 10 => stoc combo: 10
+Dupa vanzarea a 2 combo: Earl Grey 18, Placinta 8, stoc combo 8
+Total comanda: 99.68 lei
+
+--- Combo cu o componenta epuizata este refuzat ---
+Stoc Sandvis: 0, stoc combo: 0
+  [REFUZAT] Combo Sandvis si Ceai: cerut 1, disponibil 0
+Combo acceptat? false; stoc Sencha neschimbat: 19

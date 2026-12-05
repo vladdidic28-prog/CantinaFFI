@@ -1,0 +1,23 @@
+=== Etapa 4: Comanda (compozitie) ===
+
+--- Acelasi produs adaugat de doua ori => o singura linie ---
+Stoc Sencha inainte: 20
+Numar de linii in comanda: 2 (asteptat: 2)
+  Ceai verde Sencha      cantitate 5, subtotal 100.00 lei
+  Limonada cu busuioc    cantitate 1, subtotal 19.00 lei
+Stoc Sencha dupa: 15 (20 - 2 - 3)
+Total (BigDecimal, 2 zecimale): 119.00 lei
+
+--- Stoc insuficient: refuz cu mesaj, fara exceptie, stoc neschimbat ---
+Stoc Sandvis inainte: 3
+  [REFUZAT] Sandvis cu branza: cerut 5, disponibil 3
+adauga(Sandvis, 5) a intors: false
+Stoc Sandvis dupa refuz: 3 (neschimbat)
+Comanda goala? true
+
+--- Experimentul double vs BigDecimal ---
+double:     0.9999999999999999
+BigDecimal: 1.00
+new BigDecimal(0.10)   = 0.1000000000000000055511151231257827021181583404541015625
+new BigDecimal("0.10") = 0.10
+Rotunjire: new BigDecimal("2.345").setScale(2, HALF_UP) = 2.35
