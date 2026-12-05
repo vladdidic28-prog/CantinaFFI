@@ -1,0 +1,50 @@
+=== Lab4 - Etapa 3: catalogul polimorf ===
+Nr.  Produs                     Categoria             Baza     Final  Stoc
+1    Ceai verde Sencha          Bauturi calde        18.00     20.00    20
+2    Earl Grey                  Bauturi calde        18.00     20.00    20
+3    Matcha Latte               Bauturi calde        22.00     36.00     6
+4    Ceai de fructe de padure   Bauturi calde        18.00     19.50     8
+5    Ice tea de piersici        Bauturi reci         20.00     28.00    15
+6    Limonada cu busuioc        Bauturi reci         16.00     19.00    15
+7    Placinta cu mere           Patiserie            30.00     36.00    10
+8    Scone cu stafide           Patiserie            28.00     25.20     8
+9    Sandvis cu branza          Gustari sarate       24.00     26.50     3
+10   Combo Ceai si Placinta     Meniuri combo        56.00     49.84    10
+11   Combo Matcha si Scone      Meniuri combo        61.20     54.47     6
+12   Combo Sandvis si Ceai      Meniuri combo        46.50     41.39     3
+Valoarea stocului: 2518.10 lei (combo-urile nu se numara: stocul lor este al componentelor)
+
+--- dinCategoria("Bauturi calde") ---
+  Ceai verde Sencha
+  Earl Grey
+  Matcha Latte
+  Ceai de fructe de padure
+--- dinCategoria("Patiserie") ---
+  Placinta cu mere
+  Scone cu stafide
+
+--- Subclasa noua CeaiVrac: clasa Catalog NU a fost modificata ---
+Nr.  Produs                     Categoria             Baza     Final  Stoc
+1    Ceai verde Sencha          Bauturi calde        18.00     20.00    20
+2    Earl Grey                  Bauturi calde        18.00     20.00    20
+3    Matcha Latte               Bauturi calde        22.00     36.00     6
+4    Ceai de fructe de padure   Bauturi calde        18.00     19.50     8
+5    Ice tea de piersici        Bauturi reci         20.00     28.00    15
+6    Limonada cu busuioc        Bauturi reci         16.00     19.00    15
+7    Placinta cu mere           Patiserie            30.00     36.00    10
+8    Scone cu stafide           Patiserie            28.00     25.20     8
+9    Sandvis cu branza          Gustari sarate       24.00     26.50     3
+10   Combo Ceai si Placinta     Meniuri combo        56.00     49.84    10
+11   Combo Matcha si Scone      Meniuri combo        61.20     54.47     6
+12   Combo Sandvis si Ceai      Meniuri combo        46.50     41.39     3
+13   Sencha vrac                Ceai vrac            30.00     15.00    10
+Valoarea stocului: 2668.10 lei
+dinCategoria("Ceai vrac"): 1 produs
+
+--- Verificare manuala a valorii stocului pentru trei produse ---
+  Ceai verde Sencha     20.00 x 20 =   400.00 lei
+  Placinta cu mere      36.00 x 10 =   360.00 lei
+  Scone cu stafide      25.20 x  8 =   201.60 lei
+  Manual:  400.00 + 360.00 + 201.60 = 961.60 lei
+  Catalog.valoareStoc() = 961.60 lei
+  Coincid? true

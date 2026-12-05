@@ -73,6 +73,15 @@ public abstract class Produs {
         return stoc;
     }
 
+    /**
+     * true daca produsul are stoc propriu (bucati fizice pe raft). Produsele compuse
+     * (ex. meniurile combo) au stocul derivat din componente si intorc false, ca stocul
+     * sa nu fie numarat de doua ori in valoarea stocului.
+     */
+    public boolean areStocPropriu() {
+        return true;
+    }
+
     public boolean areStoc(int cantitate) {
         return cantitate > 0 && stoc >= cantitate;
     }

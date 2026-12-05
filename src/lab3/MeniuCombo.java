@@ -58,6 +58,17 @@ public class MeniuCombo extends Produs {
         return rotunjeste(sumaComponente() * (100 - Parametri.REDUCERE_COMBO) / 100.0);
     }
 
+    /** Pretul de baza al combo-ului = suma preturilor finale ale componentelor, fara reducere. */
+    @Override
+    public double getPret() {
+        return sumaComponente();
+    }
+
+    @Override
+    public boolean areStocPropriu() {
+        return false;
+    }
+
     @Override
     public void setPret(double pret) {
         throw new UnsupportedOperationException("Pretul combo-ului rezulta din componente.");
