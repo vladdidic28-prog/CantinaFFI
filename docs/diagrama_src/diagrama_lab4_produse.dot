@@ -1,0 +1,36 @@
+digraph G {
+ graph [rankdir=BT, splines=ortho, nodesep=0.35, ranksep=0.65, fontname="DejaVu Sans", fontsize=12, pad=0.25, forcelabels=true,
+        label="Fig. 1. Ierarhia produselor si interfetele capacitatilor (Lucrarea nr. 4).\nLegenda: linie plina + triunghi gol = mostenire; linie punctata + triunghi gol = implementeaza interfata;\nromb plin = compozitie; romb gol = agregare; sageata punctata = dependenta.", labelloc=b, labeljust=l];
+ node [shape=plaintext, fontname="DejaVu Sans Mono", fontsize=10];
+ edge [fontname="DejaVu Sans", fontsize=9, fontcolor="#444444", color="#222222"];
+Produs [label=<<TABLE BORDER="1" CELLBORDER="1" CELLSPACING="0" CELLPADDING="4" BGCOLOR="#F4F5EF"><TR><TD BGCOLOR="#F4F5EF"><FONT POINT-SIZE="9">&lt;&lt;abstract&gt;&gt;<BR/></FONT><B><I>Produs</I></B></TD></TR><TR><TD ALIGN="LEFT" BALIGN="LEFT">-contor: int {static}<BR ALIGN="LEFT"/>-id: int {final}<BR ALIGN="LEFT"/>-denumire: String {final}<BR ALIGN="LEFT"/>-pret: double<BR ALIGN="LEFT"/>-stoc: int<BR ALIGN="LEFT"/>-vandute: int<BR ALIGN="LEFT"/></TD></TR><TR><TD ALIGN="LEFT" BALIGN="LEFT">#Produs(String, double, int)<BR ALIGN="LEFT"/><I>+pretFinal(): double {abstract}</I><BR ALIGN="LEFT"/><I>+categorie(): String {abstract}</I><BR ALIGN="LEFT"/>+areStocPropriu(): boolean<BR ALIGN="LEFT"/>+getVandute(): int<BR ALIGN="LEFT"/><I>inregistreazaVanzare(int): void</I><BR ALIGN="LEFT"/>+compareTo(Produs): int<BR ALIGN="LEFT"/>+toString() / equals() / hashCode()<BR ALIGN="LEFT"/></TD></TR></TABLE>>];
+Comparable [label=<<TABLE BORDER="1" CELLBORDER="1" CELLSPACING="0" CELLPADDING="4" BGCOLOR="#EAF0FA"><TR><TD BGCOLOR="#EAF0FA"><FONT POINT-SIZE="9">&lt;&lt;interface&gt;&gt;<BR/></FONT><B>Comparable</B></TD></TR><TR><TD ALIGN="LEFT" BALIGN="LEFT">+compareTo(Produs): int<BR ALIGN="LEFT"/></TD></TR></TABLE>>];
+Bautura [label=<<TABLE BORDER="1" CELLBORDER="1" CELLSPACING="0" CELLPADDING="4" BGCOLOR="#F4F5EF"><TR><TD BGCOLOR="#F4F5EF"><FONT POINT-SIZE="9">&lt;&lt;abstract&gt;&gt;<BR/></FONT><B><I>Bautura</I></B></TD></TR><TR><TD ALIGN="LEFT" BALIGN="LEFT">-volumMl: int<BR ALIGN="LEFT"/></TD></TR><TR><TD ALIGN="LEFT" BALIGN="LEFT">+pretFinal(): double<BR ALIGN="LEFT"/></TD></TR></TABLE>>];
+BauturaCalda [label=<<TABLE BORDER="1" CELLBORDER="1" CELLSPACING="0" CELLPADDING="4" BGCOLOR="#F4F5EF"><TR><TD BGCOLOR="#F4F5EF"><B>BauturaCalda</B></TD></TR><TR><TD ALIGN="LEFT" BALIGN="LEFT">-infuzie: Infuzie<BR ALIGN="LEFT"/></TD></TR><TR><TD ALIGN="LEFT" BALIGN="LEFT">+pretFinal(): double<BR ALIGN="LEFT"/>+categorie(): String<BR ALIGN="LEFT"/>+minutePreparare(): int<BR ALIGN="LEFT"/></TD></TR></TABLE>>];
+BauturaRece [label=<<TABLE BORDER="1" CELLBORDER="1" CELLSPACING="0" CELLPADDING="4" BGCOLOR="#F4F5EF"><TR><TD BGCOLOR="#F4F5EF"><B>BauturaRece</B></TD></TR><TR><TD ALIGN="LEFT" BALIGN="LEFT">-cuSirop: boolean<BR ALIGN="LEFT"/></TD></TR><TR><TD ALIGN="LEFT" BALIGN="LEFT">+pretFinal(): double<BR ALIGN="LEFT"/>+categorie(): String<BR ALIGN="LEFT"/>+termenOre(): int<BR ALIGN="LEFT"/></TD></TR></TABLE>>];
+Patiserie [label=<<TABLE BORDER="1" CELLBORDER="1" CELLSPACING="0" CELLPADDING="4" BGCOLOR="#F4F5EF"><TR><TD BGCOLOR="#F4F5EF"><B>Patiserie</B></TD></TR><TR><TD ALIGN="LEFT" BALIGN="LEFT">-gramaj: int<BR ALIGN="LEFT"/>-vegana: boolean<BR ALIGN="LEFT"/></TD></TR><TR><TD ALIGN="LEFT" BALIGN="LEFT">+pretFinal(): double<BR ALIGN="LEFT"/>+categorie(): String<BR ALIGN="LEFT"/>+termenOre(): int<BR ALIGN="LEFT"/></TD></TR></TABLE>>];
+Gustare [label=<<TABLE BORDER="1" CELLBORDER="1" CELLSPACING="0" CELLPADDING="4" BGCOLOR="#F4F5EF"><TR><TD BGCOLOR="#F4F5EF"><B>Gustare</B></TD></TR><TR><TD ALIGN="LEFT" BALIGN="LEFT">-incalzita: boolean<BR ALIGN="LEFT"/></TD></TR><TR><TD ALIGN="LEFT" BALIGN="LEFT">+pretFinal(): double<BR ALIGN="LEFT"/>+categorie(): String<BR ALIGN="LEFT"/>+termenOre(): int<BR ALIGN="LEFT"/>+minutePreparare(): int<BR ALIGN="LEFT"/></TD></TR></TABLE>>];
+MeniuCombo [label=<<TABLE BORDER="1" CELLBORDER="1" CELLSPACING="0" CELLPADDING="4" BGCOLOR="#F4F5EF"><TR><TD BGCOLOR="#F4F5EF"><B>MeniuCombo</B></TD></TR><TR><TD ALIGN="LEFT" BALIGN="LEFT">-componente: List&lt;Produs&gt;<BR ALIGN="LEFT"/></TD></TR><TR><TD ALIGN="LEFT" BALIGN="LEFT">+pretFinal(): double<BR ALIGN="LEFT"/>+categorie(): String<BR ALIGN="LEFT"/>+getPret(): double<BR ALIGN="LEFT"/>+areStocPropriu(): boolean<BR ALIGN="LEFT"/>+getStoc() / scadeStoc(int)<BR ALIGN="LEFT"/></TD></TR></TABLE>>];
+CeaiVrac [label=<<TABLE BORDER="1" CELLBORDER="1" CELLSPACING="0" CELLPADDING="4" BGCOLOR="#F4F5EF"><TR><TD BGCOLOR="#F4F5EF"><B>CeaiVrac</B></TD></TR><TR><TD ALIGN="LEFT" BALIGN="LEFT">-gramajPunga: int<BR ALIGN="LEFT"/></TD></TR><TR><TD ALIGN="LEFT" BALIGN="LEFT">+pretFinal(): double<BR ALIGN="LEFT"/>+categorie(): String<BR ALIGN="LEFT"/></TD></TR></TABLE>>];
+Perisabil [label=<<TABLE BORDER="1" CELLBORDER="1" CELLSPACING="0" CELLPADDING="4" BGCOLOR="#EAF0FA"><TR><TD BGCOLOR="#EAF0FA"><FONT POINT-SIZE="9">&lt;&lt;interface&gt;&gt;<BR/></FONT><B>Perisabil</B></TD></TR><TR><TD ALIGN="LEFT" BALIGN="LEFT">+termenOre(): int<BR ALIGN="LEFT"/>+seVindeInAceeasiZi(): boolean {default}<BR ALIGN="LEFT"/>+eticheta(): String {default}<BR ALIGN="LEFT"/></TD></TR></TABLE>>];
+PreparatLaComanda [label=<<TABLE BORDER="1" CELLBORDER="1" CELLSPACING="0" CELLPADDING="4" BGCOLOR="#EAF0FA"><TR><TD BGCOLOR="#EAF0FA"><FONT POINT-SIZE="9">&lt;&lt;interface&gt;&gt;<BR/></FONT><B>PreparatLaComanda</B></TD></TR><TR><TD ALIGN="LEFT" BALIGN="LEFT">+minutePreparare(): int<BR ALIGN="LEFT"/>+asteptare(): String {default}<BR ALIGN="LEFT"/></TD></TR></TABLE>>];
+Infuzie [label=<<TABLE BORDER="1" CELLBORDER="1" CELLSPACING="0" CELLPADDING="4" BGCOLOR="#EAF0FA"><TR><TD BGCOLOR="#EAF0FA"><FONT POINT-SIZE="9">&lt;&lt;enum&gt;&gt;<BR/></FONT><B>Infuzie</B></TD></TR><TR><TD ALIGN="LEFT" BALIGN="LEFT">VERDE, NEGRU, FRUCTE, MATCHA<BR ALIGN="LEFT"/>-supliment: double<BR ALIGN="LEFT"/>-minuteInfuzare: int<BR ALIGN="LEFT"/></TD></TR><TR><TD ALIGN="LEFT" BALIGN="LEFT"> </TD></TR></TABLE>>];
+Bautura -> Produs [arrowhead=empty, arrowsize=1.4];
+Patiserie -> Produs [arrowhead=empty, arrowsize=1.4];
+Gustare -> Produs [arrowhead=empty, arrowsize=1.4];
+MeniuCombo -> Produs [arrowhead=empty, arrowsize=1.4];
+CeaiVrac -> Produs [arrowhead=empty, arrowsize=1.4];
+BauturaCalda -> Bautura [arrowhead=empty, arrowsize=1.4];
+BauturaRece -> Bautura [arrowhead=empty, arrowsize=1.4];
+Produs -> Comparable [arrowhead=empty, style=dashed, arrowsize=1.4];
+BauturaRece -> Perisabil [arrowhead=empty, style=dashed, arrowsize=1.4];
+Patiserie -> Perisabil [arrowhead=empty, style=dashed, arrowsize=1.4];
+Gustare -> Perisabil [arrowhead=empty, style=dashed, arrowsize=1.4];
+BauturaCalda -> PreparatLaComanda [arrowhead=empty, style=dashed, arrowsize=1.4];
+Gustare -> PreparatLaComanda [arrowhead=empty, style=dashed, arrowsize=1.4];
+MeniuCombo -> Produs [dir=back, arrowtail=odiamond, arrowsize=1.4, xlabel="2..*"];
+BauturaCalda -> Infuzie [style=dashed, arrowhead=vee, xlabel="foloseste"];
+ {rank=same; Bautura; Patiserie; MeniuCombo; CeaiVrac;}
+ {rank=same; BauturaCalda; BauturaRece; Gustare;}
+ {rank=same; Perisabil; PreparatLaComanda; Infuzie;}
+}

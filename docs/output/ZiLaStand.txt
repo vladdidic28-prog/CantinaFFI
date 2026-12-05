@@ -1,7 +1,24 @@
-=== O zi la Ceainaria Frunza ===
-N = 7 | produse minime = 7 | reducere combo = 11% | cadou la fiecare al 6-lea bon
+=== O zi la Ceainaria Frunza (versiunea 2) ===
+N = 7 | procent fix = 7% | prag = 130 lei (-15 lei) | top 4 | cadou la fiecare al 6-lea bon
 
->>> Comanda 1 (regula 'Perechea de ceai' activa)
+Catalogul la deschidere:
+Nr.  Produs                     Categoria             Baza     Final  Stoc
+1    Ceai verde Sencha          Bauturi calde        18.00     20.00    20
+2    Earl Grey                  Bauturi calde        18.00     20.00    20
+3    Matcha Latte               Bauturi calde        22.00     36.00     6
+4    Ceai de fructe de padure   Bauturi calde        18.00     19.50     8
+5    Ice tea de piersici        Bauturi reci         20.00     28.00    15
+6    Limonada cu busuioc        Bauturi reci         16.00     19.00    15
+7    Placinta cu mere           Patiserie            30.00     36.00    10
+8    Scone cu stafide           Patiserie            28.00     25.20     8
+9    Sandvis cu branza          Gustari sarate       24.00     26.50     3
+10   Combo Ceai si Placinta     Meniuri combo        56.00     49.84    10
+11   Combo Matcha si Scone      Meniuri combo        61.20     54.47     6
+12   Combo Sandvis si Ceai      Meniuri combo        46.50     41.39     3
+13   Sencha vrac                Ceai vrac            30.00     15.00    10
+Valoarea stocului la deschidere: 2668.10 lei
+
+>>> Comanda 1, ora 10:00
 --------------------------------------------------------------
 Ceainaria Frunza - BON NR. 1
 --------------------------------------------------------------
@@ -12,91 +29,138 @@ Subtotal                                             65.20 lei
 Reducere 'Perechea de ceai'                          -6.30 lei
 TOTAL                                                58.90 lei
 --------------------------------------------------------------
+Comanda este gata in aproximativ 3 min.
 
->>> Comanda 2 (regula inactiva)
+>>> Comanda 2, ora 11:30
 --------------------------------------------------------------
 Ceainaria Frunza - BON NR. 2
 --------------------------------------------------------------
-Limonada cu busuioc                2 x   19.00 =     38.00 lei
+Limonada cu busuioc                3 x   19.00 =     57.00 lei
 Placinta cu mere                   1 x   36.00 =     36.00 lei
+Ice tea de piersici                2 x   28.00 =     56.00 lei
 --------------------------------------------------------------
-Subtotal                                             74.00 lei
-TOTAL                                                74.00 lei
+Subtotal                                            149.00 lei
+Reducere 'Peste 130 lei: -15 lei'                   -15.00 lei
+TOTAL                                               134.00 lei
 --------------------------------------------------------------
+Comanda se serveste imediat.
 
->>> Comanda 3 (meniu combo)
+>>> Comanda 3, ora 12:15
 --------------------------------------------------------------
 Ceainaria Frunza - BON NR. 3
 --------------------------------------------------------------
 Combo Ceai si Placinta             1 x   49.84 =     49.84 lei
-Ice tea de piersici                1 x   28.00 =     28.00 lei
+Sencha vrac                        1 x   15.00 =     15.00 lei
+Earl Grey                          1 x   20.00 =     20.00 lei
 --------------------------------------------------------------
-Subtotal                                             77.84 lei
-TOTAL                                                77.84 lei
+Subtotal                                             84.84 lei
+Reducere 'Procent fix 7%'                            -5.94 lei
+TOTAL                                                78.90 lei
 --------------------------------------------------------------
-  [REFUZAT] Sandvis cu branza: cerut 5, disponibil 3
+Comanda este gata in aproximativ 4 min.
 
->>> Comanda 4 (refuzata partial: stoc insuficient)
+>>> Comanda 4, ora 13:00
 --------------------------------------------------------------
 Ceainaria Frunza - BON NR. 4
 --------------------------------------------------------------
-Earl Grey                          1 x   20.00 =     20.00 lei
-Limonada cu busuioc                1 x   19.00 =     19.00 lei
+Sandvis cu branza                  2 x   26.50 =     53.00 lei
+Matcha Latte                       1 x   36.00 =     36.00 lei
+Ceai de fructe de padure           1 x   19.50 =     19.50 lei
 --------------------------------------------------------------
-Subtotal                                             39.00 lei
-TOTAL                                                39.00 lei
+Subtotal                                            108.50 lei
+Reducere 'Procent fix 7%'                            -7.60 lei
+TOTAL                                               100.90 lei
 --------------------------------------------------------------
+Comanda este gata in aproximativ 6 min.
 
->>> Comanda 5
+>>> Comanda 5, ora 15:30 (happy hour)
 --------------------------------------------------------------
 Ceainaria Frunza - BON NR. 5
 --------------------------------------------------------------
-Sandvis cu branza                  3 x   26.50 =     79.50 lei
+Ice tea de piersici                4 x   28.00 =    112.00 lei
+Limonada cu busuioc                2 x   19.00 =     38.00 lei
 --------------------------------------------------------------
-Subtotal                                             79.50 lei
-TOTAL                                                79.50 lei
+Subtotal                                            150.00 lei
+Reducere 'Happy hour -20% bauturi reci'             -30.00 lei
+TOTAL                                               120.00 lei
 --------------------------------------------------------------
+Comanda se serveste imediat.
 
->>> Comanda 6 (bonul nr. k, cu cadou)
+>>> Comanda 6, ora 16:00 (happy hour)
 --------------------------------------------------------------
 Ceainaria Frunza - BON NR. 6
 --------------------------------------------------------------
-Matcha Latte                       1 x   36.00 =     36.00 lei
+Limonada cu busuioc                1 x   19.00 =     19.00 lei
 Placinta cu mere                   1 x   36.00 =     36.00 lei
+Earl Grey                          1 x   20.00 =     20.00 lei
 --------------------------------------------------------------
-Subtotal                                             72.00 lei
+Subtotal                                             75.00 lei
 Reducere 'Perechea de ceai'                          -9.00 lei
-TOTAL                                                63.00 lei
+TOTAL                                                66.00 lei
 CADOU (bonul nr. 6): un plic de ceai Sencha de incercare
 --------------------------------------------------------------
-  [REFUZAT] Combo Sandvis si Ceai: cerut 1, disponibil 0
+Comanda este gata in aproximativ 4 min.
 
->>> Comanda 7 (combo refuzat: componenta epuizata)
+>>> Comanda 7, ora 17:30
 --------------------------------------------------------------
 Ceainaria Frunza - BON NR. 7
 --------------------------------------------------------------
-Ice tea de piersici                3 x   28.00 =     84.00 lei
+Combo Matcha si Scone              3 x   54.47 =    163.41 lei
+Ceai verde Sencha                  2 x   20.00 =     40.00 lei
 --------------------------------------------------------------
-Subtotal                                             84.00 lei
-TOTAL                                                84.00 lei
+Subtotal                                            203.41 lei
+Reducere 'Peste 130 lei: -15 lei'                   -15.00 lei
+TOTAL                                               188.41 lei
 --------------------------------------------------------------
+Comanda este gata in aproximativ 3 min.
+
+>>> Comanda 8, ora 18:00 (sandvis refuzat: stoc insuficient)
+  [REFUZAT] Sandvis cu branza: cerut 2, disponibil 1
+--------------------------------------------------------------
+Ceainaria Frunza - BON NR. 8
+--------------------------------------------------------------
+Scone cu stafide                   1 x   25.20 =     25.20 lei
+--------------------------------------------------------------
+Subtotal                                             25.20 lei
+Reducere 'Procent fix 7%'                            -1.76 lei
+TOTAL                                                23.44 lei
+--------------------------------------------------------------
+Comanda se serveste imediat.
 
 ========== INCHIDEREA ZILEI ==========
-Numar de bonuri emise: 7
-Incasari totale: 476.24 lei  (58.90 + 74.00 + 77.84 + 39.00 + 79.50 + 63.00 + 84.00)
-Produsul cel mai vandut: Ice tea de piersici (4 buc.)
+Numar de bonuri emise: 8
+Incasari totale: 770.55 lei  (58.90 + 134.00 + 78.90 + 100.90 + 120.00 + 66.00 + 188.41 + 23.44)
 
-Stoc ramas:
-  Ceai verde Sencha           18
-  Earl Grey                   18
-  Matcha Latte                 5
-  Ceai de fructe de padure     8
-  Ice tea de piersici         11
-  Limonada cu busuioc         12
+Reducerile acordate, pe reguli:
+  Perechea de ceai                  2 bonuri    15.30 lei
+  Peste 130 lei: -15 lei            2 bonuri    30.00 lei
+  Procent fix 7%                    3 bonuri    15.30 lei
+  Happy hour -20% bauturi reci      1 bon       30.00 lei
+  TOTAL reduceri                                90.60 lei
+
+Topul produselor dupa vanzari (top 4):
+  1. Ice tea de piersici         6 buc.
+  2. Limonada cu busuioc         6 buc.
+  3. Ceai verde Sencha           4 buc.
+  4. Combo Matcha si Scone       3 buc.
+
+Stocul ramas (ordonat alfabetic):
+  Ceai de fructe de padure     7
+  Ceai verde Sencha           16
+  Combo Ceai si Placinta       7  (derivat din componente)
+  Combo Matcha si Scone        2  (derivat din componente)
+  Combo Sandvis si Ceai        1  (derivat din componente)
+  Earl Grey                   17
+  Ice tea de piersici          9
+  Limonada cu busuioc          9
+  Matcha Latte                 2
   Placinta cu mere             7
-  Scone cu stafide             7
-  Sandvis cu branza            0
-Combo-uri (stoc derivat din componente):
-  Combo Ceai si Placinta       7
-  Combo Matcha si Scone        5
-  Combo Sandvis si Ceai        0
+  Sandvis cu branza            1
+  Scone cu stafide             3
+  Sencha vrac                  9
+Valoarea stocului ramas: 1780.60 lei
+
+Produse perisabile ramase, de casat la inchidere (termen <= 24 h):
+  Ice tea de piersici          9 buc. (valabil 24 h, se vinde azi)
+  Limonada cu busuioc          9 buc. (valabil 24 h, se vinde azi)
+  Sandvis cu branza            1 buc. (valabil 12 h, se vinde azi)

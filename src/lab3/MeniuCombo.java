@@ -26,8 +26,8 @@ public class MeniuCombo extends Produs {
         if (p == null) {
             throw new IllegalArgumentException("Componenta nu poate fi null.");
         }
-        if (p instanceof MeniuCombo) {
-            throw new IllegalArgumentException("Un combo nu poate contine alt combo.");
+        if (!p.areStocPropriu()) { // lab4: fara instanceof pe clasa concreta
+            throw new IllegalArgumentException("Un combo nu poate contine un produs compus (alt combo).");
         }
         if (componente.contains(p)) {
             throw new IllegalArgumentException("Componenta exista deja in combo: " + p.getDenumire());
